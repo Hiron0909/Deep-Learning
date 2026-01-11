@@ -1,0 +1,39 @@
+Artificial Neural Networks (ANNs) - Detailed Explanation
+1.	What is an Artificial Neural Network (ANN)? An Artificial Neural Network is a computing system inspired by the structure and functioning of the human brain. Just like our brain processes information through interconnected neurons, an ANN processes data using layers of artificial neurons or nodes.
+Purpose: ANNs are used to model complex relationships between inputs and outputs. They can learn patterns from data and make predictions, classifications, or decisions. Applications: Image recognition, speech recognition, natural language processing, autonomous driving, medical diagnosis, and more.
+2.	Structure of ANN ANN consists of layers of nodes (neurons) connected by weighted links. A typical ANN has three main types of layers:
+•	Input Layer: Receives raw data. Each neuron represents one feature.
+•	Hidden Layer(s): Intermediate layers performing computations using weights, biases, and activation functions. Can be one or multiple layers.
+•	Output Layer: Produces the final result.
+3.	Components of a Neuron
+•	Inputs (x1, x2, …, xn): Features coming into the neuron.
+•	Weights (w1, w2, …, wn): Importance assigned to each input.
+•	Bias (b): Allows the neuron to shift the activation function.
+•	Activation Function (f): Determines the output of the neuron based on the weighted sum.
+Neuron output formula: y = f(w1x1 + w2x2 + … + wnxn + b)
+4.	Activation Functions Introduce non-linearity, allowing ANNs to learn complex patterns.
+•	Sigmoid: σ(x) = 1/(1+e^-x), Output: 0 to 1
+•	ReLU: f(x) = max(0, x), Output: 0 to ∞
+•	Tanh: tanh(x) = (e^x - e-x)/(ex + e^-x), Output: -1 to 1
+5.	How ANN Learns (Training)
+•	Forward Propagation: Input passes through network layer by layer.
+•	Compute Loss: Difference between predicted and actual output (MSE, Cross-Entropy).
+•	Backward Propagation: Uses Gradient Descent to update weights and biases.
+•	Iteration (Epochs): Repeat forward and backward propagation until error is minimized.
+6.	Types of ANN
+•	Feedforward Neural Network (FNN): Data moves forward only.
+•	Convolutional Neural Network (CNN): Specialized for images.
+•	Recurrent Neural Network (RNN): Handles sequences.
+•	Deep Neural Network (DNN): ANN with multiple hidden layers.
+•	Autoencoder: Learns compressed representation of data.
+•	Generative Networks (GANs): Generate new data similar to training data.
+7.	Strengths of ANN
+•	Can model complex, non-linear relationships.
+•	Automatically learns features from raw data.
+•	Works for diverse tasks: classification, regression, clustering, generation.
+8.	Limitations of ANN
+•	Requires large amounts of data.
+•	Computationally expensive.
+•	Black-box nature: Hard to interpret decisions.
+•	Risk of overfitting if not properly regularized.
+Summary: ANNs are networks of interconnected neurons that learn patterns from data through iterative training using weights, biases, and activation functions. They mimic the brain but in a simplified computational way.
